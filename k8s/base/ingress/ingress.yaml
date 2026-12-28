@@ -18,9 +18,9 @@ spec:
   ingressClassName: alb
   tls:
     - hosts:
-        - bookstore.b17catsvsdogs.xyz
+        - bookstore.b18facebook.store
   rules:
-    - host: bookstore.b17catsvsdogs.xyz
+    - host: bookstore.b18facebook.store
       http:
         paths:
           - path: /

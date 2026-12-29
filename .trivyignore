@@ -1,0 +1,13 @@
+# Trivy IaC findings accepted for now (scan: .github/workflows/terraform.yml).
+# Each is a known trade-off, not an oversight -- revisit before production use.
+
+# EKS API endpoint is public: kubectl/terraform run from a laptop and from CI.
+AWS-0040
+# EKS public endpoint open to 0.0.0.0/0: narrow via var.public_access_cidrs.
+AWS-0041
+# Monitoring EC2 needs unrestricted egress to pull images and scrape services.
+AWS-0104
+# Monitoring EC2 SSH open to any IP: narrow via var.admin_cidr_blocks.
+AWS-0107
+# Public subnets assign public IPs by default (by design for public subnets).
+AWS-0164

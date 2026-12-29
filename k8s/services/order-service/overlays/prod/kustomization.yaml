@@ -12,4 +12,4 @@ resources:
 images:
 - name: bookstore-order-service
   newName: 258506449696.dkr.ecr.us-west-1.amazonaws.com/bookstore-order-service
-  newTag: f65e749a
+  newTag: 2179fb85
